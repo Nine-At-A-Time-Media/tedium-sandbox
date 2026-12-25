@@ -33,3 +33,5 @@ Tire-kick PR marker: 006 (fast-forward land, 429 criterion 1)
 Tire-kick PR marker: 007 (go-live build, worker from template-tools 07ff3d4)
 
 Tire-kick PR marker: T3 (hold label, block_labels preflight)
+
+Tire-kick PR marker: 1307-normal
